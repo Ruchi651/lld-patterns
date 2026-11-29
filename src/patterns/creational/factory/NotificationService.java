@@ -1,4 +1,4 @@
-package patterns.factory;
+package patterns.creational.factory;
 
 public abstract class NotificationService {
     public abstract Notification createNotification();

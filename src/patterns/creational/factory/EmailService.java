@@ -1,4 +1,4 @@
-package patterns.factory;
+package patterns.creational.factory;
 
 public class EmailService extends NotificationService {
     public Notification createNotification(){
