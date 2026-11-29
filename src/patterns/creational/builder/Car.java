@@ -1,4 +1,4 @@
-package patterns.creational.factory.builder;
+package patterns.creational.builder;
 
 public class Car {
     private String engine;

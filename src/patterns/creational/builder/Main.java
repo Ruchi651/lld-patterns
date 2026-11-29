@@ -1,6 +1,6 @@
-package patterns.creational.factory.builder;
+package patterns.creational.builder;
 
-import patterns.creational.factory.builder.Car.CarBuilder;
+import patterns.creational.builder.Car.CarBuilder;
 
 
 public class Main {
