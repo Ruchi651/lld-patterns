@@ -24,8 +24,8 @@ Low-level design practice in Java: design patterns and machine-coding problems.
 - [ ] Facade
 
 ### Behavioral
-- [ ] Strategy
-- [ ] Observer
+- [x] Strategy
+- [x] Observer
 - [ ] State
 
 ### Problems
