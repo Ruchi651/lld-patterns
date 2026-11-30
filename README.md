@@ -16,7 +16,7 @@ Low-level design practice in Java: design patterns and machine-coding problems.
 - [x] Builder
 - [x] Factory Method
 - [ ] Abstract Factory
-- [ ] Singleton
+- [x] Singleton
 
 ### Structural
 - [ ] Decorator
@@ -26,9 +26,9 @@ Low-level design practice in Java: design patterns and machine-coding problems.
 ### Behavioral
 - [x] Strategy
 - [x] Observer
-- [ ] State
+- [x] State
 
 ### Problems
 - [x] Tic-Tac-Toe
 - [ ] Parking Lot
-- [ ] Vending Machine
+- [x] Vending Machine
