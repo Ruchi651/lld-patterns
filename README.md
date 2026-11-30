@@ -29,6 +29,6 @@ Low-level design practice in Java: design patterns and machine-coding problems.
 - [ ] State
 
 ### Problems
-- [ ] Tic-Tac-Toe
+- [x] Tic-Tac-Toe
 - [ ] Parking Lot
 - [ ] Vending Machine
